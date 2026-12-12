@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.text {
+  display: flex;
+  background-color: rgb(139, 140, 211);
+  justify-content: space-between;
+  color: rgb(240, 240, 245);
+  align-items: center;
+  padding: 10px;
+}
+.link {
+  display: flex;
+  gap: 20px;
+}
+.link a {
+  color: rgb(241, 241, 249);
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  background-color: #e9ecf4;
+  padding: 20px;
+  border-radius: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.child {
+  border: 2px solid white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  height: 200px;
+  width: 33%;
+  border-radius: 5%;
+  text-align: center;
+  background-color: rgb(254, 254, 254);
+}
+.btn {
+  width: 80%;
+  height: 15%;
+  background-color: rgb(72, 148, 230);
+  color: white;
+}
+
+body {
+  font-family: Arial;
+  background-color: white;
+  padding: 20px;
+}
+
+.chapter1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f4f6fb;
+  border: 2px solid purple;
+  padding: 15px;
+  height: 60px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.box {
+  background-color: #a768e3;
+  color: white;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.example2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f4f6fb;
+  border: 2px solid purple;
+  padding: 15px;
+  height: 60px;
+  border-radius: 10px;
+  margin: 10px;
+  justify-content: center;
+}
+
+.example3 {
+  justify-content: flex-end;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f1f2f5;
+  border: 2px solid purple;
+  padding: 15px;
+  height: 60px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.example4 {
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f1f2f5;
+  border: 2px solid purple;
+  padding: 15px;
+  height: 60px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.example5 {
+  justify-content: space-around;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f1f2f5;
+  border: 2px solid purple;
+  padding: 15px;
+  height: 60px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.chapter2 {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.example6 {
+  display: flex;
+  width: 40%;
+  border: 2px solid pink;
+  height: 200px;
+  justify-content: flex-start;
+  gap: 5px;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.example7 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  border: 2px solid pink;
+  width: 40%;
+  height: 200px;
+  gap: 5px;
+  padding-bottom: 5px;
+}
+
+.example8 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 200px;
+  border: 2px solid pink;
+  width: 40%;
+  gap: 5px;
+  align-items: center;
+}
+
+.example9 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  height: 200px;
+  border: 2px solid pink;
+  width: 40%;
+  padding: 10px;
+  gap: 5px;
+}
+
+.web {
+  border: 1px solid lightblue;
+  padding: 10px;
+  margin-top: 30px;
+  border-radius: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4d8089;
+  color: white;
+  padding: 10px 20px;
+}
+
+.link {
+  display: flex;
+  gap: 20px;
+}
+
+.link a {
+  color: white;
+  text-decoration: none;
+}
+
+.greeting {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: whitesmoke;
+  padding: 30px;
+  text-align: center;
+  color: rgb(9, 12, 59);
+}
+
+.greeting a {
+  background-color: #6cb864;
+  color: white;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card {
+  width: 33%;
+  border: 1px solid black;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #4d8089;
+  color: white;
+  margin-top: 15px;
+  width: 100%;
+  height: 30px;
+}
